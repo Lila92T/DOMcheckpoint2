@@ -1,0 +1,36 @@
+.container {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #342763;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 3rem;
+
+}
+
+#color-box {
+  width: 80rem;
+  height: 40rem;
+  background: #d7d7d7;
+  margin: 1.2rem auto;
+  border-radius: 1rem;
+}
+
+#change-color-btn {
+  margin: 1rem;
+  padding: 0.8em 1rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  border: none;
+  background-color: #342763;
+  color: #fefefe;
+  border-radius: 1.5rem;
+  transition: all 0.4s ease-in;
+}
+#change-color-btn:hover {
+  border: 2px solid #fefefe;
+  transform: translateY(-2px);
+  box-shadow: 2px 2px 5px #342763;
+}
